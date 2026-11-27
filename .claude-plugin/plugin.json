@@ -1,0 +1,34 @@
+{
+  "name": "supchains",
+  "displayName": "SupChains",
+  "version": "1.0.2",
+  "description": "Demand planning, demand forecasting, S&OP and inventory planning advice from SupChains and Nicolas Vandeput: the 13 practices of the SupChains Way and the 16 articles behind them.",
+  "author": {
+    "name": "SupChains",
+    "email": "info@supchains.com",
+    "url": "https://supchains.com"
+  },
+  "homepage": "https://supchains.com/supchains-way/",
+  "repository": "https://github.com/SupChains/supchains-way",
+  "license": "CC-BY-NC-ND-4.0",
+  "keywords": [
+    "demand planning",
+    "demand forecasting",
+    "forecasting",
+    "S&OP",
+    "inventory planning",
+    "inventory optimization",
+    "safety stock",
+    "service level",
+    "forecast accuracy",
+    "Forecast Value Added",
+    "FVA",
+    "MAPE",
+    "supply chain"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://supchains.com/supchains-way/",
+  "supportUrl": "https://supchains.com/lets-talk/",
+  "privacyPolicyUrl": "https://supchains.com/privacy-policy-2/",
+  "termsOfServiceUrl": "https://supchains.com/terms-and-conditions/"
+}

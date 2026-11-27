@@ -1,0 +1,41 @@
+{
+  "name": "supchains",
+  "owner": {
+    "name": "SupChains",
+    "email": "info@supchains.com"
+  },
+  "metadata": {
+    "description": "The SupChains Way: demand planning and inventory planning advice from SupChains."
+  },
+  "plugins": [
+    {
+      "name": "supchains",
+      "source": "./",
+      "description": "Demand planning, demand forecasting, S&OP and inventory planning advice from SupChains and Nicolas Vandeput: the 13 practices of the SupChains Way and the 16 articles behind them.",
+      "version": "1.0.2",
+      "author": {
+        "name": "SupChains",
+        "email": "info@supchains.com",
+        "url": "https://supchains.com"
+      },
+      "homepage": "https://supchains.com/supchains-way/",
+      "license": "CC-BY-NC-ND-4.0",
+      "keywords": [
+        "demand planning",
+        "demand forecasting",
+        "forecasting",
+        "S&OP",
+        "inventory planning",
+        "inventory optimization",
+        "safety stock",
+        "service level",
+        "forecast accuracy",
+        "Forecast Value Added",
+        "FVA",
+        "MAPE",
+        "supply chain"
+      ],
+      "category": "business"
+    }
+  ]
+}
